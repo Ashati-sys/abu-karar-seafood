@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Abu Karar Seafood Shop in Hilla, its mission and services.">
+  <title>About Us | Abu Karar Seafood</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <!-- Google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- One external CSS file shared by all pages -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Sets Arabic/English and RTL/LTR before the page is drawn -->
+  <script src="js/lang-init.js"></script>
+</head>
+<body>
+
+  <!-- ===== Header and navigation (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Abu Karar Seafood logo" width="44" height="44">
+        <span>Abu Karar <small>Seafood Shop - Hilla</small></span>
+      </a>
+      <div class="header-actions">
+        <!-- Language button: its text is set by i18n.js -->
+        <button class="lang-toggle" id="langToggle" type="button" lang="ar">العربية</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav" data-i18n-skip>&#9776;</button>
+      </div>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fish.html">Our Fish</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Page banner ===== -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>About Abu Karar Seafood</h1>
+        <p>A local fish shop serving the people of Hilla</p>
+      </div>
+    </section>
+
+    <!-- ===== Who we are ===== -->
+    <section class="section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Who We Are</h2>
+          <p data-i18n-html="aboutIntro">Abu Karar Seafood Shop (<bdi lang="ar">محل ابو كرار لبيع الأسماك البحرية</bdi>) is a fish shop in the Nader 3rd area of Hilla, Babylon. We sell fresh sea fish, river fish and shrimp to families and restaurants in the city.</p>
+          <p>Customers can choose their fish at the shop, ask us to clean it, and have it delivered to their home. Orders can also be booked in advance on WhatsApp.</p>
+        </div>
+        <figure>
+          <img src="images/shop-display.jpg" alt="A whole salmon on a white tray in front of boxes of fish at the shop" width="351" height="298">
+          <figcaption>Fresh fish on display at the shop.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Mission ===== -->
+    <section class="section section-light">
+      <div class="container">
+        <h2 class="section-title">Our Mission</h2>
+        <p class="section-intro">To give every family in Hilla easy access to fresh, good-quality fish, cleaned and ready to cook, at the shop or at their door.</p>
+
+        <h3>What We Offer</h3>
+        <ul class="check-list">
+          <li>A wide choice of sea fish, river fish and shrimp</li>
+          <li>Cleaning service: scaling, gutting, filleting and cutting</li>
+          <li>Home delivery service</li>
+          <li>Booking orders in advance on WhatsApp</li>
+          <li>Answers to your questions by phone</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Information table ===== -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Shop Information</h2>
+        <div class="table-wrapper">
+          <table class="info-table">
+            <caption>Main details about the shop and its services</caption>
+            <thead>
+              <tr>
+                <th scope="col">Item</th>
+                <th scope="col">Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Shop name</td>
+                <td>Abu Karar Seafood Shop</td>
+              </tr>
+              <tr>
+                <td>Address</td>
+                <td>Nader 3rd, Hilla, Babylon, Iraq</td>
+              </tr>
+              <tr>
+                <td>Phone (calls and questions)</td>
+                <td><a href="tel:+9647815131067">0781 513 1067</a></td>
+              </tr>
+              <tr>
+                <td>WhatsApp (booking only)</td>
+                <td><a href="https://wa.me/9647807469500">0780 746 9500</a></td>
+              </tr>
+              <tr>
+                <td>Cleaning service</td>
+                <td>Available</td>
+              </tr>
+              <tr>
+                <td>Delivery service</td>
+                <td>Available</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <h2>Abu Karar Seafood</h2>
+        <p>Fresh sea and river fish in Hilla, with cleaning and delivery services.</p>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <ul>
+          <li>Nader 3rd, Hilla, Babylon, Iraq</li>
+          <li>Calls: <a href="tel:+9647815131067">0781 513 1067</a></li>
+          <li>WhatsApp (booking): <a href="https://wa.me/9647807469500">0780 746 9500</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="fish.html">Our Fish</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> Abu Karar Seafood Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

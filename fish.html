@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Types of fresh fish and seafood sold at Abu Karar Seafood Shop in Hilla.">
+  <title>Our Fish | Abu Karar Seafood</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <!-- Google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- One external CSS file shared by all pages -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Sets Arabic/English and RTL/LTR before the page is drawn -->
+  <script src="js/lang-init.js"></script>
+</head>
+<body>
+
+  <!-- ===== Header and navigation (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Abu Karar Seafood logo" width="44" height="44">
+        <span>Abu Karar <small>Seafood Shop - Hilla</small></span>
+      </a>
+      <div class="header-actions">
+        <!-- Language button: its text is set by i18n.js -->
+        <button class="lang-toggle" id="langToggle" type="button" lang="ar">العربية</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav" data-i18n-skip>&#9776;</button>
+      </div>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fish.html" aria-current="page">Our Fish</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Page banner ===== -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Our Fish</h1>
+        <p>Different types of fresh fish and seafood available at our shop</p>
+      </div>
+    </section>
+
+    <!-- ===== Fish types with filter ===== -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Choose Your Fish</h2>
+        <p class="section-intro">Use the buttons to show sea fish, river fish or shellfish only.</p>
+
+        <!-- Filter buttons: data-filter matches data-category on the cards -->
+        <div class="filter-bar">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="sea" aria-pressed="false">Sea Fish</button>
+          <button class="filter-btn" type="button" data-filter="river" aria-pressed="false">River Fish</button>
+          <button class="filter-btn" type="button" data-filter="shellfish" aria-pressed="false">Shellfish</button>
+        </div>
+        <p class="result-count" id="resultCount" aria-live="polite" data-i18n-skip>Showing 12 types of fish</p>
+
+        <div class="fish-grid">
+          <article class="fish-card" data-category="sea">
+            <img src="images/pomfret.jpg" alt="Silver pomfret (zubaidi) fish arranged in rows" width="351" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Silver Pomfret</h3>
+              <p class="arabic-name" lang="ar">زبيدي</p>
+              <p>A flat, silver sea fish with soft white meat. A favourite in Iraq, usually fried or grilled.</p>
+              <span class="tag">Sea Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="sea">
+            <img src="images/grouper.jpg" alt="Four spotted grouper (hamour) fish side by side" width="351" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Grouper</h3>
+              <p class="arabic-name" lang="ar">هامور</p>
+              <p>Firm, white meat with a mild taste. Great for grilling, frying or cooking in sauce.</p>
+              <span class="tag">Sea Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="sea">
+            <img src="images/salmon.jpg" alt="Fresh salmon steaks with pink flesh on white paper" width="351" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Salmon</h3>
+              <p class="arabic-name" lang="ar">سلمون</p>
+              <p>Rich, pink meat full of healthy oils. Good for the oven, the grill or the pan.</p>
+              <span class="tag">Sea Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="sea">
+            <img src="images/mullet.jpg" alt="A box full of small grey mullet fish" width="351" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Mullet</h3>
+              <p class="arabic-name" lang="ar">بياح</p>
+              <p>Small to medium silver fish with a tasty, oily meat. Popular for frying.</p>
+              <span class="tag">Sea Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="sea">
+            <img src="images/yellowfin-sea-bream.jpg" alt="Grey sea bream with yellow fins in a red basket" width="352" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Yellowfin Sea Bream</h3>
+              <p class="arabic-name" lang="ar">سمك الشانك</p>
+              <p>A silver-grey sea fish with yellow fins and sweet white meat. Very good grilled whole.</p>
+              <span class="tag">Sea Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="sea">
+            <img src="images/threadfin-bream.jpg" alt="Pink threadfin bream fish with yellow stripes in rows" width="352" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Threadfin Bream</h3>
+              <p class="arabic-name" lang="ar">سمك البسي</p>
+              <p>A pink fish with thin yellow stripes. Its tender meat is ideal for frying.</p>
+              <span class="tag">Sea Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="sea">
+            <img src="images/croaker.jpg" alt="Three large silver croaker fish on a white table" width="351" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Croaker</h3>
+              <p class="arabic-name" lang="ar">نويبي</p>
+              <p>A long silver fish with mild, flaky white meat. Good for frying and grilling.</p>
+              <span class="tag">Sea Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="sea">
+            <img src="images/trevally.jpg" alt="Silver trevally fish with yellow tails" width="351" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Trevally</h3>
+              <p class="arabic-name" lang="ar">سمك الجش</p>
+              <p>A silver fish with a yellow tail and firm meat that stays juicy when grilled.</p>
+              <span class="tag">Sea Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="sea">
+            <img src="images/tuna.jpg" alt="A hand holding a fresh blue tuna above a pile of tuna" width="351" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Tuna</h3>
+              <p class="arabic-name" lang="ar">تونة</p>
+              <p>Firm, dark-red meat. Cut it into steaks for grilling or cook it in sauce.</p>
+              <span class="tag">Sea Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="river">
+            <img src="images/carp.jpg" alt="Large common carp fish with big golden scales" width="351" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Common Carp</h3>
+              <p class="arabic-name" lang="ar">كارب</p>
+              <p>A big freshwater fish with large scales. A classic choice for Iraqi masgouf.</p>
+              <span class="tag">River Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="river">
+            <img src="images/grass-carp.jpg" alt="Green grass carp fish on ice" width="351" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Grass Carp</h3>
+              <p class="arabic-name" lang="ar">كارب عشبي</p>
+              <p>A long greenish freshwater fish with firm meat. Good for frying and grilling.</p>
+              <span class="tag">River Fish</span>
+            </div>
+          </article>
+
+          <article class="fish-card" data-category="shellfish">
+            <img src="images/shrimp.jpg" alt="A hand holding four large fresh shrimp" width="352" height="348" loading="lazy">
+            <div class="fish-card-body">
+              <h3>Shrimp</h3>
+              <p class="arabic-name" lang="ar">روبيان</p>
+              <p>Large fresh shrimp, perfect for rice dishes like machboos, or for grilling and frying.</p>
+              <span class="tag">Shellfish</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cleaned fish gallery ===== -->
+    <section class="section section-light" id="cleaned">
+      <div class="container">
+        <h2 class="section-title">Cleaned &amp; Ready to Cook</h2>
+        <p class="section-intro">With our cleaning service, we scale, gut, open and cut your fish in the shop, so you take it home ready for cooking.</p>
+
+        <div class="gallery">
+          <figure>
+            <img src="images/cleaned-salmon-butterfly.jpg" alt="A whole salmon cleaned and opened flat (butterflied)" width="351" height="348" loading="lazy">
+            <figcaption>Salmon opened flat</figcaption>
+          </figure>
+          <figure>
+            <img src="images/cleaned-fillets.jpg" alt="Two skin-on fish fillets with the bones removed" width="351" height="348" loading="lazy">
+            <figcaption>Boneless fillets</figcaption>
+          </figure>
+          <figure>
+            <img src="images/cleaned-split-fish.jpg" alt="Three fish cleaned and split open on a wooden board" width="351" height="348" loading="lazy">
+            <figcaption>Split for grilling</figcaption>
+          </figure>
+          <figure>
+            <img src="images/cleaned-salmon-portions.jpg" alt="Salmon cut into neat portions" width="351" height="298" loading="lazy">
+            <figcaption>Cut into portions</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <h2>Abu Karar Seafood</h2>
+        <p>Fresh sea and river fish in Hilla, with cleaning and delivery services.</p>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <ul>
+          <li>Nader 3rd, Hilla, Babylon, Iraq</li>
+          <li>Calls: <a href="tel:+9647815131067">0781 513 1067</a></li>
+          <li>WhatsApp (booking): <a href="https://wa.me/9647807469500">0780 746 9500</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="fish.html">Our Fish</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> Abu Karar Seafood Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/fish-filter.js"></script>
+</body>
+</html>
