@@ -481,6 +481,44 @@ textarea:focus-visible {
   border-bottom: none;
 }
 
+/* Daily prices table (prices page) */
+.price-table .price {
+  font-weight: 700;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;   /* digits line up in the column */
+}
+
+.price-table tbody tr:nth-child(even) {
+  background-color: #f4f8fb;
+}
+
+.stock {
+  display: inline-block;
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.stock-in  { background-color: #e3f5e9; color: #1d6b3a; }
+.stock-low { background-color: #fff4d6; color: #8a5a00; }
+.stock-out { background-color: #fde4e4; color: #a12828; }
+
+/* Phones: smaller cell padding so the 4 columns fit the screen */
+@media (max-width: 599px) {
+  .price-table th,
+  .price-table td {
+    padding: 0.7rem 0.45rem;
+    font-size: 0.9rem;
+  }
+}
+
+.price-note {
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
 /* ---------- 9. Contact page ---------- */
 .contact-grid {
   display: grid;

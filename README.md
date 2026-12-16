@@ -5,6 +5,7 @@ Final project for Web Page Design. A website for a real fish shop in Hilla, Iraq
 ## Pages
 - `index.html` - Home: hero, services, call to action
 - `fish.html` - Our Fish: 12 fish types with a category filter, and a gallery of cleaned fish
+- `prices.html` - Daily Prices: a table of today's price per kilo and availability for each fish
 - `about.html` - About: who we are, mission, list of services, information table
 - `contact.html` - Contact: address, phone, WhatsApp and a contact form
 

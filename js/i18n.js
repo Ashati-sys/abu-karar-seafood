@@ -17,6 +17,9 @@ const translations = {
   "Our Fish | Abu Karar Seafood": "أسماكنا | أبو كرار للأسماك",
   "About Us | Abu Karar Seafood": "من نحن | أبو كرار للأسماك",
   "Contact Us | Abu Karar Seafood": "اتصل بنا | أبو كرار للأسماك",
+  "Daily Prices | Abu Karar Seafood": "الأسعار اليومية | أبو كرار للأسماك",
+  "Today's fish prices per kilo at Abu Karar Seafood Shop in Hilla.":
+    "أسعار السمك اليوم للكيلو في محل أبو كرار للأسماك في الحلة.",
   "Abu Karar Seafood Shop in Hilla, Iraq: fresh sea and river fish, cleaning and delivery.":
     "محل أبو كرار للأسماك في الحلة، العراق: أسماك بحرية ونهرية طازجة، مع خدمة التنظيف والتوصيل.",
   "Types of fresh fish and seafood sold at Abu Karar Seafood Shop in Hilla.":
@@ -33,6 +36,7 @@ const translations = {
   "Main navigation": "القائمة الرئيسية",
   "Home": "الرئيسية",
   "Our Fish": "أسماكنا",
+  "Prices": "الأسعار",
   "About": "من نحن",
   "Contact": "اتصل بنا",
 
@@ -176,6 +180,23 @@ const translations = {
   "Cleaning service": "خدمة التنظيف",
   "Delivery service": "خدمة التوصيل",
   "Available": "متوفرة",
+
+  // Prices page
+  "Daily Prices": "الأسعار اليومية",
+  "Today's fish prices at our shop": "أسعار السمك اليوم في محلنا",
+  "Today's Prices": "أسعار اليوم",
+  "Last updated:": "آخر تحديث:",
+  "Prices per kilo in Iraqi dinars (IQD)": "الأسعار للكيلو بالدينار العراقي",
+  "Fish": "السمك",
+  "Type": "النوع",
+  "Price per kg (IQD)": "سعر الكيلو (دينار)",
+  "Availability": "التوفر",
+  "Limited": "كمية محدودة",
+  "Out of stock": "غير متوفر",
+  "Prices change daily with the market. Call us on":
+    "الأسعار تتغير يومياً حسب السوق. اتصل بنا على",
+  "to confirm today's price, or book on WhatsApp.":
+    "لتأكيد سعر اليوم، أو احجز على واتساب.",
 
   // Contact page
   "Contact Us": "اتصل بنا",
