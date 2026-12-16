@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Today's fish prices per kilo at Abu Karar Seafood Shop in Hilla.">
+  <title>Daily Prices | Abu Karar Seafood</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <!-- Google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- One external CSS file shared by all pages -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Sets Arabic/English and RTL/LTR before the page is drawn -->
+  <script src="js/lang-init.js"></script>
+</head>
+<body>
+
+  <!-- ===== Header and navigation (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Abu Karar Seafood logo" width="44" height="44">
+        <span>Abu Karar <small>Seafood Shop - Hilla</small></span>
+      </a>
+      <div class="header-actions">
+        <!-- Language button: its text is set by i18n.js -->
+        <button class="lang-toggle" id="langToggle" type="button" lang="ar">العربية</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav" data-i18n-skip>&#9776;</button>
+      </div>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fish.html">Our Fish</a></li>
+        <li><a href="prices.html" aria-current="page">Prices</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Page banner ===== -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Daily Prices</h1>
+        <p>Today's fish prices at our shop</p>
+      </div>
+    </section>
+
+    <!-- ===== Prices table =====
+         To update the prices: change the numbers in the "price" cells
+         and the date in the <time> tag below. -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Today's Prices</h2>
+        <p class="section-intro">Last updated: <time datetime="2026-12-16">16/12/2026</time></p>
+        <div class="table-wrapper">
+          <table class="info-table price-table">
+            <caption>Prices per kilo in Iraqi dinars (IQD)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Fish</th>
+                <th scope="col">Type</th>
+                <th scope="col">Price per kg (IQD)</th>
+                <th scope="col">Availability</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Silver Pomfret</td>
+                <td>Sea Fish</td>
+                <td class="price">17,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Grouper</td>
+                <td>Sea Fish</td>
+                <td class="price">10,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Salmon</td>
+                <td>Sea Fish</td>
+                <td class="price">9,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Mullet</td>
+                <td>Sea Fish</td>
+                <td class="price">9,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Yellowfin Sea Bream</td>
+                <td>Sea Fish</td>
+                <td class="price">9,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Threadfin Bream</td>
+                <td>Sea Fish</td>
+                <td class="price">5,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Croaker</td>
+                <td>Sea Fish</td>
+                <td class="price">10,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Trevally</td>
+                <td>Sea Fish</td>
+                <td class="price">6,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Tuna</td>
+                <td>Sea Fish</td>
+                <td class="price">6,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Common Carp</td>
+                <td>River Fish</td>
+                <td class="price">5,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Grass Carp</td>
+                <td>River Fish</td>
+                <td class="price">5,500</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+              <tr>
+                <td>Shrimp</td>
+                <td>Shellfish</td>
+                <td class="price">12,000</td>
+                <td><span class="stock stock-in">Available</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="price-note">Prices change daily with the market. Call us on <a href="tel:+9647815131067">0781 513 1067</a> to confirm today's price, or book on WhatsApp.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <h2>Abu Karar Seafood</h2>
+        <p>Fresh sea and river fish in Hilla, with cleaning and delivery services.</p>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <ul>
+          <li>Nader 3rd, Hilla, Babylon, Iraq</li>
+          <li>Calls: <a href="tel:+9647815131067">0781 513 1067</a></li>
+          <li>WhatsApp (booking): <a href="https://wa.me/9647807469500">0780 746 9500</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="fish.html">Our Fish</a></li>
+          <li><a href="prices.html">Prices</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> Abu Karar Seafood Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
